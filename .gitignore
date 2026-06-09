@@ -1,0 +1,45 @@
+# ============================================================
+#  SAFETY-FIRST .gitignore (allowlist style)
+#  Default = IGNORE EVERYTHING. Only explicitly-allowed code is tracked.
+#  This guarantees the professor's data, datasets, papers, models,
+#  and credentials can never be committed by accident.
+# ============================================================
+
+# 1) Ignore everything at the repo root by default
+/*
+
+# 2) Re-include ONLY the code/docs we want to share
+!/.gitignore
+!/README.md
+!/shoreline_extraction/
+!/yolo_madrid/
+
+# 3) Inside the allowed folders, still exclude data / outputs / models / artifacts
+shoreline_extraction/data/
+shoreline_extraction/outputs/
+yolo_madrid/data/
+yolo_madrid/runs/
+yolo_madrid/kaggle_results/
+yolo_madrid/kaggle_kernel/
+
+# 4) Belt-and-suspenders: never track these anywhere
+**/__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tif
+*.tiff
+*.pkl
+*.npz
+**/venv/
+**/.venv/
+**/.ipynb_checkpoints/
+.DS_Store
+# credentials / secrets — never commit
+kaggle.json
+*.key
+*.pem
+.env

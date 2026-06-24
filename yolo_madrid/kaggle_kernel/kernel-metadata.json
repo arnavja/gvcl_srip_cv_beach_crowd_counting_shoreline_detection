@@ -1,0 +1,13 @@
+{
+  "id": "arnav170/madrid-shoreline-yolov8-seg",
+  "title": "madrid-shoreline-yolov8-seg",
+  "code_file": "madrid-shoreline-yolo.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

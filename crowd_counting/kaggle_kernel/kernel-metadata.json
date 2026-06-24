@@ -1,0 +1,15 @@
+{
+  "id": "arnav170/cc-detr-crowd-counting",
+  "title": "cc-detr-crowd-counting",
+  "code_file": "cc-detr-crowd-counting.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "tthien/shanghaitech"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

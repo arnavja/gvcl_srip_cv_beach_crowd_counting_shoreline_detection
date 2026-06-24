@@ -13,14 +13,48 @@
 !/README.md
 !/shoreline_extraction/
 !/yolo_madrid/
+!/yolo_shoreline_package/
+!/beach_crowd/
+!/crowd_counting/
+
+# presentations/ kept locally but not pushed
 
 # 3) Inside the allowed folders, still exclude data / outputs / models / artifacts
+
+# shoreline_extraction — keep src + small outputs
 shoreline_extraction/data/
-shoreline_extraction/outputs/
+
+# yolo_madrid — keep notebooks + small kaggle_results
 yolo_madrid/data/
 yolo_madrid/runs/
-yolo_madrid/kaggle_results/
-yolo_madrid/kaggle_kernel/
+
+# beach_crowd — keep src + frames_index.csv + a few sample overlays
+beach_crowd/videos/
+beach_crowd/frames/*.jpg
+beach_crowd/annotated/
+beach_crowd/annotated_tiled/
+beach_crowd/gt/
+beach_crowd/videos_out/
+
+# crowd_counting — keep src + manual GT + RT-DETR pseudo-GT overlays + notebooks
+crowd_counting/input/
+crowd_counting/ckpts/
+crowd_counting/output/
+crowd_counting/output_detr/
+crowd_counting/output_yolo11x/
+crowd_counting/output_ccdetr/
+crowd_counting/output_hfdetr/
+crowd_counting/ground_truth_v2/
+crowd_counting/ground_truth_v3/
+crowd_counting/ground_truth_v3_extra/
+crowd_counting/ground_truth_detr_test/
+crowd_counting/ground_truth_hfdetr/
+crowd_counting/ground_truth_manual/
+crowd_counting/pseudolabels/
+crowd_counting/ccdetr_dataset/
+crowd_counting/external/
+crowd_counting/presentation/
+crowd_counting/.venv*/
 
 # 4) Belt-and-suspenders: never track these anywhere
 **/__pycache__/
@@ -34,10 +68,15 @@ yolo_madrid/kaggle_kernel/
 *.tiff
 *.pkl
 *.npz
+*.avi
+*.mp4
+**/node_modules/
 **/venv/
-**/.venv/
+**/.venv*/
 **/.ipynb_checkpoints/
 .DS_Store
+~$*
+
 # credentials / secrets — never commit
 kaggle.json
 *.key

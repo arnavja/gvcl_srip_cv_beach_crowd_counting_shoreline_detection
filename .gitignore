@@ -10,14 +10,22 @@
 
 # 2) Re-include ONLY the code/docs we want to share
 !/.gitignore
+!/.gitattributes
 !/README.md
+!/PROJECT_REPORT.md
 !/shoreline_extraction/
 !/yolo_madrid/
 !/yolo_shoreline_package/
 !/beach_crowd/
 !/crowd_counting/
+!/presentations/
 
-# presentations/ kept locally but not pushed
+# presentations/ — only the timelapse videos are pushed; decks (.pptx) and
+# everything else in this folder stay local unless explicitly added later.
+# (must ignore the dir's contents first, then re-include *.mp4 — git won't
+# apply a file-level unignore inside a directory that's still ignored)
+/presentations/*
+!/presentations/*.mp4
 
 # 3) Inside the allowed folders, still exclude data / outputs / models / artifacts
 
@@ -71,6 +79,7 @@ crowd_counting/.venv*/
 *.npz
 *.avi
 *.mp4
+!/presentations/*.mp4
 **/node_modules/
 **/venv/
 **/.venv*/

@@ -40,6 +40,7 @@ beach_crowd/videos_out/
 crowd_counting/input/
 crowd_counting/ckpts/
 crowd_counting/output/
+crowd_counting/output_*/
 crowd_counting/output_detr/
 crowd_counting/output_yolo11x/
 crowd_counting/output_ccdetr/
